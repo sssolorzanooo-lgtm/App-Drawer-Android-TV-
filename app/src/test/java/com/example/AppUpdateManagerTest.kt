@@ -28,10 +28,10 @@ class AppUpdateManagerTest {
 
   @Test
   fun isAllowedHttpsUrl_restrictsToGitHubHttps() {
-    assertTrue(AppUpdateManager.isAllowedHttpsUrl("https://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/latest"))
-    assertTrue(AppUpdateManager.isAllowedHttpsUrl("https://api.github.com/repos/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/latest"))
+    assertTrue(AppUpdateManager.isAllowedHttpsUrl("https://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/latest"))
+    assertTrue(AppUpdateManager.isAllowedHttpsUrl("https://api.github.com/repos/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/latest"))
     assertTrue(AppUpdateManager.isAllowedHttpsUrl("https://objects.githubusercontent.com/file.apk"))
-    assertFalse(AppUpdateManager.isAllowedHttpsUrl("http://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-"))
+    assertFalse(AppUpdateManager.isAllowedHttpsUrl("http://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-"))
     assertFalse(AppUpdateManager.isAllowedHttpsUrl("https://evil.example.com/app.apk"))
   }
 
@@ -40,12 +40,12 @@ class AppUpdateManagerTest {
     val json = """
       {
         "tag_name": "build-12",
-        "html_url": "https://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/tag/build-12",
+        "html_url": "https://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/tag/build-12",
         "body": "Bug fixes",
         "assets": [
           {
             "name": "AppDrawer-v1.0-build12.apk",
-            "browser_download_url": "https://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/download/build-12/AppDrawer-v1.0-build12.apk",
+            "browser_download_url": "https://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/download/build-12/AppDrawer-v1.0-build12.apk",
             "size": 2500000
           }
         ]
@@ -58,7 +58,7 @@ class AppUpdateManagerTest {
     assertEquals("build-12", info.tagName)
     assertEquals("AppDrawer-v1.0-build12.apk", info.apkName)
     assertEquals(
-      "https://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/tag/build-12",
+      "https://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/tag/build-12",
       info.releasePageUrl,
     )
     assertEquals(2_500_000L, info.sizeBytes)
@@ -89,7 +89,7 @@ class AppUpdateManagerTest {
   @Test
   fun repoAndUserAgent_matchAppDrawer() {
     assertEquals("sssolorzanooo-lgtm", AppUpdateManager.GITHUB_OWNER)
-    assertEquals("App-Drawer-Hdmi-", AppUpdateManager.GITHUB_REPO)
+    assertEquals("App-Drawer-Android-TV-", AppUpdateManager.GITHUB_REPO)
     assertEquals("AppDrawer-Updater", AppUpdateManager.USER_AGENT)
   }
 }

@@ -40,7 +40,7 @@ class AppUpdateUiTest {
   private val sampleRelease = AppReleaseInfo(
     buildNumber = 15,
     tagName = "build-15",
-    releasePageUrl = "https://github.com/sssolorzanooo-lgtm/App-Drawer-Hdmi-/releases/tag/build-15",
+    releasePageUrl = "https://github.com/sssolorzanooo-lgtm/App-Drawer-Android-TV-/releases/tag/build-15",
     apkName = "AppDrawer-v1.0-build15.apk",
   )
 

@@ -91,7 +91,7 @@ class AppUpdateManager(
 
   companion object {
     const val GITHUB_OWNER = "sssolorzanooo-lgtm"
-    const val GITHUB_REPO = "App-Drawer-Hdmi-"
+    const val GITHUB_REPO = "App-Drawer-Android-TV-"
     const val LATEST_RELEASE_URL =
       "https://api.github.com/repos/$GITHUB_OWNER/$GITHUB_REPO/releases/latest"
     const val RELEASES_PAGE_URL =
