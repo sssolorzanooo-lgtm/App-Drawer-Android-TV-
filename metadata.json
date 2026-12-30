@@ -1,0 +1,6 @@
+{
+  "name": "App Drawer Android TV",
+  "description": "Floating Android TV app drawer for Android TV, sideloaded applications, and HDMI inputs with GitHub release update checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
