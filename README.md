@@ -1,5 +1,4 @@
 # App Drawer for Android TV
-
 <img width="1672" height="941" alt="05303812ea1dbb71d13c1d25c9512e0e5b9e1a866da887b1be29e3c38efee759" src="https://github.com/user-attachments/assets/5ebb0989-001a-4f31-8fd3-29817564bd08" />
 
 A floating app drawer for Android TV that puts your TV apps, sideloaded apps and HDMI inputs in one place, all usable with the remote.
